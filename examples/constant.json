@@ -1,0 +1,9 @@
+{
+  "sources": {
+    "general": {"tokens": 120000000000, "max_exposure": 1},
+    "domain": {"tokens": 2000000000, "max_exposure": 10}
+  },
+  "stages": [
+    {"tokens": 100000000000, "percent": {"general": 80, "domain": 20}}
+  ]
+}

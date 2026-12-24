@@ -1,0 +1,13 @@
+# Private experiments and local training artifacts
+/local/
+/data/
+/runs/
+/checkpoints/
+.env
+.env.*
+
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
